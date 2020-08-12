@@ -9,10 +9,10 @@ So  if we go to our terminal and navigate to our surf-exel file (which is in the
 and run our editor<br/>
 `python3.7 main.py`<br/>
 we should get out this:<br/>
-`Welcome to surf-exel command-line editor
-please make sure the file you are going to edit is pre-made and it can accessible to surf-exel
-please enter the path, 
- if you don't know what path is, write --h{path} 
+`Welcome to surf-exel command-line editor<br/>
+please make sure the file you are going to edit is pre-made and it can accessible to surf-exel<br/>
+please enter the path, <br/>
+ if you don't know what path is, write --h{path} <br/>
 path: `<br/>
 <br/>
 if you enter your path, like for example<br/>
