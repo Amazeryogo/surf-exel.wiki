@@ -1,8 +1,14 @@
+# How to compile surf-exel from v5.4 onwards 
+
+# NOTE THAT YOU NEED TO UNZIP SURF-EXEL FOR IT TO WORK  
+
+
 navigate to your local surf-exel copy on your terminal using cd 
+
 
 assuming you installed it in your downloads folder, write this as follows -
 
-# NOTE THAT YOU NEED TO UNZIP SURF-EXEL FOR IT TO WORK  
+
 
 ## $ cd Downloads
 
