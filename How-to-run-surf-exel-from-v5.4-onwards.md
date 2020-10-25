@@ -13,13 +13,13 @@ assuming you installed it in your downloads folder, write this as follows -
 ## $ cd Downloads
 
 ## $ cd surf-exel 
-# after writing surf-exel give a press on  tab 
+ after writing surf-exel give a press on  tab 
 
 assuming you are on linux -
 
 ## $ bash run.sh 
 
-# assuming you are on Windows/Macos/other -
+assuming you are on Windows/Macos/other -
 
 ## $ sh run.sh 
 
